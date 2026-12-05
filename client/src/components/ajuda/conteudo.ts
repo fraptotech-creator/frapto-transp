@@ -49,7 +49,7 @@ export const MODULOS: Modulo[] = [
         titulo: "Criar a sua conta",
         resumo: "Cadastre a sua empresa em menos de um minuto.",
         passos: [
-          "Na página do Frapto Transp, clique em Assinar.",
+          "Na página do Frotaclara, clique em Assinar.",
           "Mais rápido: clique em Continuar com Google e escolha a sua conta do Google.",
           "Ou preencha o nome da empresa, o seu nome (opcional), o e-mail e uma senha de pelo menos 8 caracteres e clique em Criar conta.",
           "Ative a assinatura para liberar o sistema.",
