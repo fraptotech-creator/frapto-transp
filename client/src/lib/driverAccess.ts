@@ -21,7 +21,7 @@ export function linkAtivacao(origem: string, token: string): string {
 // de instalar o app no celular (Android) ou o passo a passo (iPhone).
 export function mensagemAtivacao(p: { usuario: string; link: string }): string {
   return [
-    "Seu acesso ao Frapto Transp:",
+    "Seu acesso ao Frotaclara:",
     "",
     `Usuário: ${p.usuario}`,
     `Crie sua senha por este link (uso único, vale 7 dias):`,
@@ -34,7 +34,7 @@ export function mensagemAtivacao(p: { usuario: string; link: string }): string {
 // Para motorista que JÁ tem senha: só o link do app (instala por lá).
 export function mensagemApp(url: string): string {
   return [
-    "App do motorista Frapto Transp:",
+    "App do motorista Frotaclara:",
     url,
     "",
     "Entre com seu usuário e senha e toque em *Instalar o app* para colocar o ícone na tela do seu celular.",
