@@ -22,7 +22,7 @@ export function rastreioDeveEstarAtivo(viagens) {
 // cabeçalho. O corpo vai com source:"native" e o servidor converte m/s→km/h.
 export function configRastreio(token) {
   return {
-    backgroundTitle: "Frapto Motorista",
+    backgroundTitle: "Frotaclara Motorista",
     backgroundMessage: "Viagem em andamento — compartilhando sua localização.",
     requestPermissions: true,
     stale: false,

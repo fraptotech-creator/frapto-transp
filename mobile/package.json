@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "App do motorista do Frapto Transp: viagens + GPS em segundo plano (Android).",
+  "description": "App do motorista do Frotaclara: viagens + GPS em segundo plano (Android).",
   "scripts": {
     "build": "vite build"
   },

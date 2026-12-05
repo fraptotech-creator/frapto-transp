@@ -27,7 +27,10 @@ env:
   # segredos não for ESTA, o build FALHA em vez de publicar um APK que não
   # atualiza por cima do app já instalado nos celulares (fail-closed).
   CERT_SHA256: 1e2425aa223ecce862a8551575cf4dc652b82e15b266511ae9d6c5d1371e847f
-  APK_NAME: frapto-motorista.apk
+  APK_NAME: frotaclara-motorista.apk
+  # Nome da época Frapto Transp: a Release leva uma CÓPIA com este nome para o
+  # link antigo (servidor ainda não atualizado) não dar 404 durante a troca.
+  APK_NAME_ANTIGO: frapto-motorista.apk
 
 jobs:
   build:
@@ -120,7 +123,7 @@ jobs:
       - name: Guarda o APK no run (cópia de segurança)
         uses: actions/upload-artifact@v4
         with:
-          name: frapto-motorista-apk
+          name: frotaclara-motorista-apk
           path: ${{ env.APK_NAME }}
           if-no-files-found: error
 
@@ -129,7 +132,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           TAG="app-motorista-v1.0.${{ github.run_number }}"
-          gh release create "$TAG" "$APK_NAME" \
+          cp "$APK_NAME" "$APK_NAME_ANTIGO"
+          gh release create "$TAG" "$APK_NAME" "$APK_NAME_ANTIGO" \
             --title "App do motorista 1.0.${{ github.run_number }}" \
             --notes "APK do app do motorista (viagens + GPS em segundo plano). Commit ${GITHUB_SHA::7}. Download para o motorista: https://www.fraptotransp.com.br/baixar/app-motorista.apk" \
             --latest
