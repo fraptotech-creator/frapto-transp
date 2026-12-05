@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
 import { describe, it, expect } from "vitest";
 import {
   BASE,
@@ -35,6 +37,19 @@ describe("app do motorista — regras puras", () => {
     // backgroundMessage é o que mantém o GPS com o app em segundo plano.
     expect(c.backgroundMessage).toBeTruthy();
     expect(c.requestPermissions).toBe(true);
+    // Título da notificação fixa do GPS: o motorista vê o nome do produto.
+    expect(c.backgroundTitle).toBe("Frotaclara Motorista");
+  });
+
+  it("nome novo no celular, MAS o appId não muda (senão não atualiza por cima)", () => {
+    const cfg = JSON.parse(
+      readFileSync(
+        path.resolve(__dirname, "../mobile/capacitor.config.json"),
+        "utf8"
+      )
+    ) as { appId: string; appName: string };
+    expect(cfg.appName).toBe("Frotaclara Motorista");
+    expect(cfg.appId).toBe("app.fraptotransp.motorista");
   });
 
   it("aponta para o domínio próprio de produção (https)", () => {

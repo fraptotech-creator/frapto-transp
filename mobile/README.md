@@ -1,4 +1,4 @@
-# Frapto Motorista — app do motorista (Android)
+# Frotaclara Motorista — app do motorista (Android)
 
 App nativo (Capacitor) que junta, num APK só, o que o motorista precisa:
 

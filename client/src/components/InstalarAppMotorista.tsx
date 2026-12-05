@@ -41,7 +41,7 @@ export default function InstalarAppMotorista() {
           <div className="flex items-center gap-2 font-semibold">
             <Smartphone className="h-4 w-4 text-primary" />
             {plataforma === "android"
-              ? "Instale o app Frapto Motorista"
+              ? "Instale o app Frotaclara Motorista"
               : "Coloque o app na tela do iPhone"}
           </div>
           <button
