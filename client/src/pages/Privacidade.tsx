@@ -8,18 +8,18 @@ export default function Privacidade() {
   return (
     <LegalLayout
       titulo="Política de Privacidade"
-      atualizadoEm="23 de novembro de 2026"
+      atualizadoEm="5 de dezembro de 2026"
     >
       <p>
-        Esta política explica como o <strong>Frapto Transp</strong> trata dados
+        Esta política explica como o <strong>Frotaclara</strong> trata dados
         pessoais, em conformidade com a Lei Geral de Proteção de Dados (Lei nº
         13.709/2018 — LGPD).
       </p>
 
       <h2>1. Quem é o controlador dos dados</h2>
       <p>
-        O Frapto Transp é um software de gestão de frota contratado por empresas
-        de transporte. Nessa relação:
+        O Frotaclara é um software de gestão de frota contratado por empresas de
+        transporte. Nessa relação:
       </p>
       <ul>
         <li>

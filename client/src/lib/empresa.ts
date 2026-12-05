@@ -1,4 +1,4 @@
-// Identificação da empresa que fornece o Frapto Transp. Fonte ÚNICA para os
+// Identificação da empresa que fornece o Frotaclara. Fonte ÚNICA para os
 // Termos, a Política de Privacidade e os rodapés públicos — o Decreto
 // 7.962/2013 (comércio eletrônico) exige razão social, CNPJ e endereço físico
 // em local de destaque no site. Mudou algum dado? Mude só aqui.
