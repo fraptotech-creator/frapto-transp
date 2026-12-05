@@ -9,10 +9,10 @@ export default function Termos() {
   return (
     <LegalLayout
       titulo="Termos de Serviço"
-      atualizadoEm="23 de novembro de 2026"
+      atualizadoEm="5 de dezembro de 2026"
     >
       <p>
-        Estes termos regem o uso do <strong>Frapto Transp</strong>, sistema de
+        Estes termos regem o uso do <strong>Frotaclara</strong>, sistema de
         gestão de frota fornecido pela <strong>{EMPRESA.razaoSocial}</strong>,
         inscrita no CNPJ sob o nº {EMPRESA.cnpj}, com sede na {EMPRESA.endereco}{" "}
         (&quot;Frapto Tech&quot;). Ao criar uma conta, você declara que leu e
@@ -21,7 +21,7 @@ export default function Termos() {
 
       <h2>1. O que é o serviço</h2>
       <p>
-        O Frapto Transp é um software de gestão de transporte oferecido por
+        O Frotaclara é um software de gestão de transporte oferecido por
         assinatura, com cadastro de veículos, motoristas e viagens, controle de
         manutenções, gestão financeira, relatórios, envio de documentos,
         assistente de inteligência artificial e rastreamento de viagens pelo

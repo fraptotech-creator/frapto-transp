@@ -23,7 +23,7 @@ export default function LegalLayout({
               <Truck className="h-5 w-5 text-white" />
             </div>
             <span className="bg-gradient-to-r from-primary to-purple-600 bg-clip-text text-xl font-bold tracking-tight text-transparent">
-              Frapto Transp
+              Frotaclara
             </span>
           </Link>
         </div>
