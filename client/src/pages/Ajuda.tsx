@@ -15,7 +15,7 @@ import {
 } from "@/components/ajuda/MenuAjuda";
 import { TopicoAjuda } from "@/components/ajuda/TopicoAjuda";
 
-const ASSUNTO_SUPORTE = "Suporte Frapto Transp";
+const ASSUNTO_SUPORTE = "Suporte Frotaclara";
 
 // Central de Ajuda (/ajuda): PÚBLICA, aberta pelo link "Suporte" da página de
 // vendas. E-mail do suporte + vídeos de cada função, organizados por módulo,
@@ -60,7 +60,7 @@ export default function Ajuda() {
               <span className="rounded-xl bg-gradient-to-br from-primary to-purple-600 p-2 shadow-lg shadow-primary/30">
                 <Truck className="h-5 w-5 text-white" />
               </span>
-              <span className="text-lg font-bold">Frapto Transp</span>
+              <span className="text-lg font-bold">Frotaclara</span>
             </a>
             <div className="flex items-center gap-4 text-sm">
               <a
