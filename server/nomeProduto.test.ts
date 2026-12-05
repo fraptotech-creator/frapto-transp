@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
 import { describe, expect, it, vi } from "vitest";
 import { emailRecuperacaoSenha } from "./_core/emailTemplates";
 import { mensagemApp, mensagemAtivacao } from "../client/src/lib/driverAccess";
@@ -27,6 +29,23 @@ describe("nome do produto nas mensagens enviadas", () => {
       expect(m).toContain("Frotaclara");
       expect(m).not.toMatch(ANTIGO);
     }
+  });
+
+  it("atalho na tela de início (manifest e iPhone) com o nome novo", () => {
+    const raiz = path.resolve(__dirname, "..");
+    const manifest = JSON.parse(
+      readFileSync(
+        path.join(raiz, "client/public/manifest.webmanifest"),
+        "utf8"
+      )
+    ) as { name: string; short_name: string };
+    expect(manifest.name).toBe("Frotaclara");
+    expect(manifest.short_name).toBe("Frotaclara");
+    const html = readFileSync(path.join(raiz, "client/index.html"), "utf8");
+    expect(html).toContain(
+      '<meta name="apple-mobile-web-app-title" content="Frotaclara" />'
+    );
+    expect(html).not.toMatch(ANTIGO);
   });
 
   it("remetente padrão mostra o nome na caixa de entrada", async () => {
