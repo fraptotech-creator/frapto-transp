@@ -20,9 +20,9 @@ export function emailRecuperacaoSenha(p: {
 }) {
   const link = escapar(p.link);
   return {
-    assunto: "Redefinir sua senha — Frapto Transp",
+    assunto: "Redefinir sua senha — Frotaclara",
     texto: [
-      "Você pediu para redefinir a senha do Frapto Transp.",
+      "Você pediu para redefinir a senha do Frotaclara.",
       "",
       `Abra este link para criar uma nova senha: ${p.link}`,
       "",
@@ -34,7 +34,7 @@ export function emailRecuperacaoSenha(p: {
 <div style="font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif;max-width:520px;margin:0 auto;padding:24px;color:#0f172a">
   <h1 style="font-size:20px;margin:0 0 16px">Redefinir sua senha</h1>
   <p style="margin:0 0 16px;line-height:1.6">
-    Você pediu para redefinir a senha do <strong>Frapto Transp</strong>.
+    Você pediu para redefinir a senha do <strong>Frotaclara</strong>.
   </p>
   <p style="margin:0 0 24px">
     <a href="${link}" style="display:inline-block;background:#2563eb;color:#fff;text-decoration:none;padding:12px 20px;border-radius:8px;font-weight:600">
