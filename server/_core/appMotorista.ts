@@ -5,6 +5,6 @@
 // motorista não muda se a hospedagem do arquivo mudar.
 export const ROTA_DOWNLOAD_APP = "/baixar/app-motorista.apk";
 
-export const NOME_ARQUIVO_APK = "frapto-motorista.apk";
+export const NOME_ARQUIVO_APK = "frotaclara-motorista.apk";
 
 export const URL_APK_MOTORISTA = `https://github.com/fraptotech-creator/frapto-transp/releases/latest/download/${NOME_ARQUIVO_APK}`;
