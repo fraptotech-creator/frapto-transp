@@ -33,7 +33,7 @@ export function exportTablePDF(
     @media print{body{padding:0}}
   </style></head><body>
     <h1>${esc(title)}</h1>
-    <div class="meta">Frapto Transp · gerado em ${esc(geradoEm)}</div>
+    <div class="meta">Frotaclara · gerado em ${esc(geradoEm)}</div>
     ${
       subtitle && subtitle.length
         ? `<div class="sub">${subtitle.map(s => esc(s)).join("<br>")}</div>`

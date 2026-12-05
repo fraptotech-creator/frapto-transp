@@ -75,7 +75,7 @@ export default function Paywall() {
             Ative sua assinatura
           </h1>
           <p className="text-sm text-slate-400">
-            Olá{user?.name ? `, ${user.name}` : ""}! Para usar o Frapto Transp,
+            Olá{user?.name ? `, ${user.name}` : ""}! Para usar o Frotaclara,
             ative o plano da sua empresa.
           </p>
         </div>

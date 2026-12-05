@@ -123,7 +123,7 @@ export default function PlatformAdmin() {
       <div>
         <h1 className="text-2xl font-bold">Administração da plataforma</h1>
         <p className="text-muted-foreground">
-          Visão de todas as empresas assinantes do Frapto Transp.
+          Visão de todas as empresas assinantes do Frotaclara.
         </p>
       </div>
 

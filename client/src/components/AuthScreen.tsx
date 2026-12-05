@@ -104,7 +104,7 @@ export default function AuthScreen({
             <Truck className="h-9 w-9 text-white" />
           </div>
           <h1 className="text-2xl font-bold tracking-tight text-white">
-            Frapto Transp
+            Frotaclara
           </h1>
           <p className="text-sm text-slate-400">Gestão de Frotas</p>
         </div>
