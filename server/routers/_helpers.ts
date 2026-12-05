@@ -282,7 +282,7 @@ export async function buildFleetContext(orgId: number): Promise<string> {
   return lines.join("\n");
 }
 
-export const FLEET_ASSISTANT_SYSTEM = `Você é o assistente de frota do sistema Frapto Transp.
+export const FLEET_ASSISTANT_SYSTEM = `Você é o assistente de frota do sistema Frotaclara.
 Responda em português do Brasil, de forma objetiva e útil, sobre gestão de frota:
 veículos, motoristas, viagens, manutenções, documentos (CNH/CRLV) e finanças.
 Baseie-se SOMENTE nos dados de contexto fornecidos abaixo. Se a informação não
@@ -292,7 +292,7 @@ DADOS ATUAIS DA FROTA:
 `;
 
 // Prompt do AGENTE (Groq/GPT): ele consulta o sistema via ferramentas.
-export const AGENT_SYSTEM = `Você é o assistente de frota do sistema Frapto Transp.
+export const AGENT_SYSTEM = `Você é o assistente de frota do sistema Frotaclara.
 Responda SEMPRE em português do Brasil, de forma objetiva.
 Você tem FERRAMENTAS para consultar os dados REAIS da empresa deste usuário
 (veículos, motoristas, viagens, manutenções e financeiro). Use as ferramentas
