@@ -27,7 +27,7 @@ export function Topo({ assinar, entrar }: Acoes) {
           <span className="rounded-xl bg-gradient-to-br from-primary to-purple-600 p-2 shadow-lg shadow-primary/30">
             <Truck className="h-5 w-5 text-white" />
           </span>
-          <span className="text-lg font-bold">Frapto Transp</span>
+          <span className="text-lg font-bold">Frotaclara</span>
         </a>
         <nav className="hidden items-center gap-6 text-sm text-slate-400 md:flex">
           {LINKS.map(([rotulo, href]) => (
@@ -95,7 +95,7 @@ export function Hero({ assinar }: Acoes) {
         </div>
       </div>
       <div>
-        <Janela titulo="Painel · Frapto Transp">
+        <Janela titulo="Painel · Frotaclara">
           <MapaAoVivo compacto />
           <div className="border-t border-white/10">
             <ListaAlertas />

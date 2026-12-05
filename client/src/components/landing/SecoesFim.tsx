@@ -223,7 +223,7 @@ export function Rodape() {
         <span className="rounded-lg bg-gradient-to-br from-primary to-purple-600 p-1.5">
           <Truck className="h-4 w-4 text-white" />
         </span>
-        <span className="font-semibold text-slate-300">Frapto Transp</span>
+        <span className="font-semibold text-slate-300">Frotaclara</span>
       </div>
       Gestão de Frotas • {new Date().getFullYear()}
       <div className="mt-3 flex flex-wrap justify-center gap-x-5 gap-y-1">
