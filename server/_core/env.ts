@@ -24,9 +24,11 @@ export const ENV = {
   superAdminEmail: process.env.SUPER_ADMIN_EMAIL ?? "",
   // E-mail transacional (Resend) — hoje só recuperação de senha.
   resendApiKey: process.env.RESEND_API_KEY ?? "",
-  // Remetente. Precisa ser do domínio verificado no Resend, senão ele recusa.
+  // Remetente no formato "Nome <endereço>": o nome é o que aparece na caixa de
+  // entrada. O endereço precisa ser do domínio verificado no Resend.
   emailRemetente:
-    process.env.EMAIL_REMETENTE ?? "nao-responda@fraptotransp.com.br",
+    process.env.EMAIL_REMETENTE ??
+    "Frotaclara <nao-responda@fraptotransp.com.br>",
   // Assistente de IA — CHAVE-PADRÃO DO SISTEMA (fallback quando a empresa não
   // configurou a própria). ATENÇÃO LGPD: a IA lê dados reais do cliente
   // (veículos/motoristas/viagens/financeiro); com estas vars setadas, os dados
