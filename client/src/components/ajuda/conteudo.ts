@@ -68,6 +68,20 @@ export const MODULOS: Modulo[] = [
         ],
         video: {},
       },
+      {
+        id: "instalar-computador",
+        titulo: "Colocar o Frotaclara na área de trabalho",
+        resumo:
+          "Instale o sistema no computador e abra com dois cliques, numa janela só dele.",
+        passos: [
+          "No computador, abra o Frotaclara no Google Chrome e entre na sua conta.",
+          "Na barra de endereço, clique no ícone de instalar (Instalar Frotaclara). Se ele não aparecer, abra o menu ⋮ > Transmitir, salvar e compartilhar > Instalar Frotaclara…",
+          "Clique em Instalar.",
+          "No Windows, o Frotaclara abre numa janela própria e ganha um atalho na área de trabalho e no menu Iniciar.",
+        ],
+        dica: "No Microsoft Edge é parecido: clique no ícone de instalar na barra de endereço e depois em Instalar. Para abrir de novo, dê dois cliques no ícone Frotaclara da área de trabalho.",
+        video: {},
+      },
     ],
   },
   {
@@ -175,20 +189,6 @@ export const MODULOS: Modulo[] = [
     descricao: "O que o motorista vê e faz no celular.",
     topicos: [
       {
-        id: "app-motorista",
-        titulo: "Como o motorista usa o app",
-        resumo: "Entrar, iniciar a viagem, abrir o Waze e concluir.",
-        passos: [
-          "O motorista instala o app pelo link que você enviou no WhatsApp.",
-          "Entra com o usuário e a senha dele.",
-          "Na primeira vez, autoriza o rastreio durante as viagens.",
-          "Vê só as viagens dele, sem os valores, e toca em Iniciar viagem na saída.",
-          "Pode abrir a rota no Waze e, ao chegar, toca em Concluir viagem.",
-        ],
-        dica: "Com o app instalado, a posição é enviada mesmo com a tela apagada ou com o Waze aberto.",
-        video: { vertical: true },
-      },
-      {
         id: "app-instalar",
         titulo: "Instalar o app no celular",
         resumo:
@@ -200,6 +200,20 @@ export const MODULOS: Modulo[] = [
           "Toca em Instalar e abre o app. O ícone fica na tela do celular.",
           "No iPhone: no Safari, toca em Compartilhar e depois em “Adicionar à Tela de Início”.",
         ],
+        video: { vertical: true },
+      },
+      {
+        id: "app-motorista",
+        titulo: "Como o motorista usa o app",
+        resumo: "Entrar, iniciar a viagem, abrir o Waze e concluir.",
+        passos: [
+          "O motorista instala o app pelo link que você enviou no WhatsApp.",
+          "Entra com o usuário e a senha dele.",
+          "Na primeira vez, autoriza o rastreio durante as viagens.",
+          "Vê só as viagens dele, sem os valores, e toca em Iniciar viagem na saída.",
+          "Pode abrir a rota no Waze e, ao chegar, toca em Concluir viagem.",
+        ],
+        dica: "Com o app instalado, a posição é enviada mesmo com a tela apagada ou com o Waze aberto.",
         video: { vertical: true },
       },
     ],
